@@ -1,0 +1,40 @@
+{
+  "name": "create-bertui",
+  "version": "1.2.2",
+  "description": "Scaffolding tool for new BertUI apps - The fast, modern framework for Bun",
+  "type": "module",
+  "bin": {
+    "create-bertui": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "template"
+  ],
+  "bun-create": {
+    "preinstall": "echo '🎨 Creating new BertUI project...'",
+    "postinstall": "cd template && bun install",
+    "start": "bun run dev",
+    "build": "bun run build",
+    "test": "bun test"
+  },
+  "keywords": [
+    "bun",
+    "bun-create",
+    "elysia",
+    "react",
+    "framework",
+    "ssr",
+    "static-site-generator",
+    "file-based-routing"
+  ],
+  "author": "Pease Ernest",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BunElysiaReact/BERTUI.git"
+  },
+  "homepage": "https://github.com/BunElysiaReact/BERTUI#readme",
+  "bugs": {
+    "url": "https://github.com/BunElysiaReact/BERTUI/issues"
+  }
+}
